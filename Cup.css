@@ -1,0 +1,132 @@
+.div1{
+    height: 610px;
+    width: 40%;
+    background-color: black;
+    margin: auto;
+    margin-top: 40px;
+    margin-left: 235px;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+    position: absolute;
+}
+
+.div2{
+    height: 545px;
+    width: 90%;
+    background-color: pink;
+    margin: auto;
+    margin-top: 32px;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+    position: absolute;
+    margin-left: 30px;
+}
+
+
+.div3{
+    height: 155px;
+    width: 155px;
+    background-color: black;
+    border-radius: 99px;
+    margin-left: 57px;
+    margin-top: 103px;
+}
+
+.div4{
+    height: 60px;
+    width: 60px;
+    background-color: #ffffffff;
+    border-radius: 100px;
+    margin-left: 20px;
+    margin-top: 24px;
+    position: absolute;
+}
+
+.div5{
+    height: 40px;
+    width: 40px;
+    background-color: #ffffffff;
+    border-radius: 100px;
+    margin-left: 83px;
+    margin-top: 85px;
+    position: absolute;
+}
+
+.div6{
+    height: 155px;
+    width: 155px;
+    background-color: black;
+    border-radius: 99px;
+    margin-left: 325px;
+    margin-top: -152px;
+}
+
+.div7{
+    height: 60px;
+    width: 60px;
+    background-color: #ffffffff;
+    border-radius: 100px;
+    margin-left: 20px;
+    margin-top: 24px;
+    position: absolute;    
+}
+
+.div8{
+    height: 40px;
+    width: 40px;
+    background-color: #ffffffff;
+    border-radius: 100px;
+    margin-left: 83px;
+    margin-top: 85px;
+    position: absolute;
+}
+
+.div9{
+    height: 151px;
+    width: 256px;
+    margin: auto;
+    background-image: url(slime-removebg-preview.png);
+}
+
+.div10{
+    height: 460px;
+    width: 23%;
+    background-color: black;
+    margin-left: 54%;
+    margin-top: 95px;
+    position: absolute;
+    border-bottom-right-radius: 50px;
+    border-top-right-radius: 50px;
+}
+
+
+
+.div11{
+    height: 400px;
+    width: 84%;
+    background-color: pink;
+    margin-left: 22px;
+    margin-top: 28px;
+    border-bottom-right-radius: 35px;
+    border-top-right-radius: 53px;
+}
+
+.div12{
+    height: 231px;
+    width: 182px;
+    background-color: #000000;
+    margin-top: 91px;
+    border-bottom-right-radius: 14px;
+    border-top-right-radius: 14px;
+    position: absolute;
+}
+
+.div13{
+    height: 170px;
+    width: 152px;
+    background-color: #ffffffff;
+    margin-top: 30px;
+    border-bottom-right-radius: 14px;
+    border-top-right-radius: 14px;
+    position: absolute; 
+}
